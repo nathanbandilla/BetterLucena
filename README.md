@@ -79,7 +79,7 @@ BetterLucena is designed to be easily adapted for any Local Government Unit (LGU
 ## Project Structure
 
 ```
-betterlb/
+betterlucena/
 ├── e2e/                         # End-to-end tests
 │   └── utils/                   # Test helpers and shared testing logic
 ├── functions/                   # Serverless / backend functions (Cloudflare Pages)
@@ -191,8 +191,8 @@ See [`pipeline/README.md`](./pipeline/README.md) for complete documentation.
 
 ### 1. Clone and Install
 ```bash
-git clone https://github.com/BetterLosBanos/betterlb
-cd betterlb
+git clone https://github.com/BetterLucena/betterlucena
+cd betterlucena
 npm install
 ```
 
@@ -247,7 +247,7 @@ The Sangguniang Bayan is the legislative body of Lucena, composed of:
 - **Municipal Health Office**: Public health services
 - **Municipal Agriculture Office**: Agricultural programs
 
-See the [Government Directory](https://betterlb.org/government) on the live site for complete department listings and contact information.
+See the [Government Directory](https://betterlucena.org/government) on the live site for complete department listings and contact information.
 
 ---
 
@@ -256,7 +256,7 @@ We are looking for volunteers passionate individuals who want to make Lucena a b
 
 ### How You Can Contribute:
 1.  **Non-Developers**: Visit the `/contribute` page on the live site to suggest new services or fix outdated information via GitHub Issues (requires a free GitHub account).
-2.  **Developers**: Check the [Issues](https://github.com/BetterLosBanos/betterlb/issues) tab for "Help Wanted" or "Good First Issue" labels.
+2.  **Developers**: Check the [Issues](https://github.com/BetterLucena/betterlucena/issues) tab for "Help Wanted" or "Good First Issue" labels.
 3.  **Data Auditors**: Help us verify community submissions on GitHub to ensure the portal remains an authoritative source of information.
 4.  **Translators**: Help translate the portal to Filipino and other Philippine languages by working on `public/locales/` files.
 
@@ -274,7 +274,7 @@ We are looking for volunteers passionate individuals who want to make Lucena a b
 BetterLucena is deployed on **Cloudflare Pages** with:
 - **Frontend**: Vite build automatically deployed on push to `main` branch
 - **Backend**: Cloudflare Pages Functions for API endpoints
-- **Database**: Cloudflare D1 (`betterlb_openlgu`) for legislative data
+- **Database**: Cloudflare D1 (`betterlucena_openlgu`) for legislative data
 - **Search**: Meilisearch instance for fuzzy search
 - **KV Storage**: Weather data caching with automatic updates
 - **Wrangler**: Version 4.70.0 (pinned for compatibility)
@@ -316,8 +316,8 @@ BetterLucena aggregates data from multiple sources:
 ## 📞 Contact and Support
 
 ### For Lucena Residents
-- **Website**: https://betterlb.org
-- **GitHub Issues**: Report bugs or suggest features at [github.com/BetterLosBanos/betterlb/issues](https://github.com/BetterLosBanos/betterlb/issues)
+- **Website**: https://betterlucena.org
+- **GitHub Issues**: Report bugs or suggest features at [github.com/BetterLucena/betterlucena/issues](https://github.com/BetterLucena/betterlucena/issues)
 - **Community**: Join our community contributions via the "Contribute" page on the portal
 
 ### For Other LGUs
